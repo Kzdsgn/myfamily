@@ -27,8 +27,8 @@ const FOTO_FOLDER = 'Silsilah Keluarga - Foto';
 /** Jalankan sekali dari editor. */
 function setup() {
   const p = PropertiesService.getScriptProperties();
-  if (!p.getProperty('PASSWORD_VIEW')) p.setProperty('PASSWORD_VIEW', 'keluarga123');
-  if (!p.getProperty('PASSWORD_EDIT')) p.setProperty('PASSWORD_EDIT', 'admin123');
+  if (!p.getProperty('PASSWORD_VIEW')) p.setProperty('PASSWORD_VIEW', '12345');
+  if (!p.getProperty('PASSWORD_EDIT')) p.setProperty('PASSWORD_EDIT', 'akuadmin');
   Object.keys(SHEETS).forEach(sheet_);
   folder_();
 }
